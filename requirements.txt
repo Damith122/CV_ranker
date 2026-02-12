@@ -1,5 +1,5 @@
 streamlit
-pymupdf
+PyMuPDF==1.24.1
 pandas
 spacy
 sentence-transformers
